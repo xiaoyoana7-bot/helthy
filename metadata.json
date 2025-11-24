@@ -1,0 +1,7 @@
+{
+  "name": "Lumina - Self-Care & Fitness Dashboard",
+  "description": "A holistic dashboard for tracking fiber, workouts, hormone balance, and mindfulness, powered by Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
